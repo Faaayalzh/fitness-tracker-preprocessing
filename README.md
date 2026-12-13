@@ -4,8 +4,7 @@ A Python (pandas / scikit-learn) project that cleans, explores, and prepares a l
 
 > Group project for the Data Cleaning and Preprocessing course, Data Science Department, Umm Al-Qura University.
 
-
-[![Open In Colab](https://colab.research.google.com/drive/1XC4GZnkqz-h_hdelqNzRI1tDU1tRMdmL)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1XC4GZnkqz-h_hdelqNzRI1tDU1tRMdmL)
 
 ## Objective
 Assess the quality of the fitness data and prepare it for exploratory analysis, looking at how activity (steps, active minutes) relates to health indicators (sleep, heart rate) and mood.
